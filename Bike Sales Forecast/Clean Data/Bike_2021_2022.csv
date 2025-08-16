@@ -1,0 +1,930 @@
+Date,Bike_Model,Price,Quantity,Store_Location
+2021-09-22,Hybrid Bike,2726.48,3,New York
+2021-10-22,Road Bike,433.01,3,New York
+2022-05-24,Cruiser,4633.62,2,New York
+2021-07-21,Cruiser,3485.25,2,New York
+2021-06-21,Mountain Bike,4687.33,5,New York
+2021-12-23,Road Bike,1268.69,4,New York
+2022-06-23,Cruiser,414.66,5,New York
+2021-12-22,Road Bike,4669.3,5,New York
+2021-10-20,Cruiser,1972.3,2,New York
+2022-07-21,Electric Bike,3567.88,1,New York
+2021-01-21,Folding Bike,3795.87,1,New York
+2022-06-21,Cruiser,3455.66,1,New York
+2021-06-20,Mountain Bike,2977.63,3,New York
+2022-12-20,Road Bike,1763.14,4,New York
+2021-07-21,Hybrid Bike,4453.67,4,New York
+2022-10-22,Mountain Bike,3407.73,5,New York
+2021-08-22,Cruiser,3359.11,4,New York
+2022-04-21,Cruiser,1990.04,1,New York
+2022-01-20,BMX,1718.69,3,New York
+2021-10-22,Road Bike,2483.99,1,New York
+2021-10-20,Cruiser,4397.88,1,New York
+2022-08-20,Electric Bike,2022.25,3,New York
+2022-12-22,Road Bike,1695.74,2,New York
+2022-06-21,Mountain Bike,742.1,4,New York
+2021-05-23,Road Bike,1189.56,4,New York
+2021-04-22,BMX,3743.04,4,New York
+2022-03-21,Hybrid Bike,4459.28,2,New York
+2021-12-22,Hybrid Bike,1904.24,1,New York
+2022-09-20,Electric Bike,3952.62,5,New York
+2022-10-21,Hybrid Bike,483.94,5,New York
+2022-07-20,Road Bike,1101.55,2,New York
+2021-09-23,Hybrid Bike,205.57,4,New York
+2021-04-22,Mountain Bike,3258.52,3,New York
+2021-02-23,Electric Bike,208.0,3,New York
+2022-08-21,Cruiser,4672.0,5,New York
+2021-10-21,BMX,3688.47,5,New York
+2022-05-23,Folding Bike,4698.96,5,New York
+2021-10-20,Hybrid Bike,4699.15,3,New York
+2022-07-22,BMX,552.95,3,New York
+2021-04-22,Electric Bike,1856.11,5,New York
+2022-07-24,Cruiser,591.75,1,New York
+2022-03-21,Mountain Bike,3336.08,4,New York
+2022-10-20,Folding Bike,2346.52,1,New York
+2022-03-23,Electric Bike,4629.19,4,New York
+2022-04-22,Road Bike,406.54,3,New York
+2022-03-20,Folding Bike,1738.11,3,New York
+2022-05-20,Electric Bike,565.92,5,New York
+2022-07-24,Electric Bike,503.26,3,New York
+2022-11-21,Mountain Bike,1652.6,5,New York
+2021-01-24,Cruiser,1743.54,3,New York
+2022-10-23,Hybrid Bike,1936.14,1,New York
+2021-09-21,Road Bike,1707.82,2,New York
+2021-09-22,Road Bike,1748.18,3,New York
+2022-02-23,Folding Bike,1052.73,2,New York
+2021-03-24,Electric Bike,2260.45,2,New York
+2021-11-21,Mountain Bike,3582.08,1,New York
+2022-04-21,Hybrid Bike,310.1,2,New York
+2021-08-21,BMX,3635.37,3,New York
+2021-07-23,Road Bike,475.93,3,New York
+2022-01-20,BMX,2160.87,1,New York
+2021-05-20,BMX,717.05,2,New York
+2021-09-21,Folding Bike,2676.86,1,New York
+2022-06-21,BMX,2762.88,5,New York
+2022-01-21,Road Bike,4209.27,3,New York
+2021-07-20,Electric Bike,1889.55,5,New York
+2021-10-20,Hybrid Bike,4965.0,5,New York
+2022-12-23,Electric Bike,2987.48,1,New York
+2021-05-22,Mountain Bike,3444.37,3,New York
+2021-06-24,Folding Bike,4226.1,5,New York
+2022-03-22,Cruiser,1238.76,1,New York
+2022-02-24,Electric Bike,3971.38,5,New York
+2022-04-20,Mountain Bike,2365.51,4,New York
+2021-02-21,Road Bike,1424.39,4,New York
+2021-10-23,Cruiser,1522.7,2,New York
+2022-05-20,Folding Bike,2753.71,1,New York
+2022-07-22,Electric Bike,3423.42,3,New York
+2022-07-21,Mountain Bike,4782.03,3,New York
+2021-08-23,BMX,1421.97,1,New York
+2022-01-21,Hybrid Bike,1946.47,3,New York
+2022-03-24,Folding Bike,1468.7,4,New York
+2022-05-21,Cruiser,2635.04,4,New York
+2022-05-24,BMX,1679.74,3,New York
+2021-09-20,Mountain Bike,3127.21,5,New York
+2022-08-24,Electric Bike,1227.79,2,New York
+2022-12-23,Mountain Bike,2999.63,1,New York
+2021-09-22,Cruiser,1701.02,3,New York
+2022-06-23,Folding Bike,2897.73,3,New York
+2022-08-21,BMX,4252.0,3,New York
+2022-12-22,BMX,3712.78,5,New York
+2021-09-20,Folding Bike,3653.37,4,New York
+2022-12-21,Cruiser,1082.42,4,New York
+2022-12-20,Mountain Bike,1355.99,1,New York
+2021-09-20,Electric Bike,3882.83,2,New York
+2021-03-22,Electric Bike,3118.53,3,New York
+2022-04-22,Road Bike,2094.83,4,New York
+2021-08-22,Mountain Bike,3392.45,4,New York
+2021-06-20,Hybrid Bike,4306.93,5,New York
+2022-07-21,BMX,4188.32,4,New York
+2022-11-20,Electric Bike,381.6,5,New York
+2021-01-21,Mountain Bike,4532.3,5,New York
+2021-08-23,BMX,616.13,3,New York
+2022-01-20,Cruiser,824.62,3,New York
+2022-10-20,Hybrid Bike,1320.25,1,New York
+2022-04-24,Hybrid Bike,1879.33,4,New York
+2022-02-21,Cruiser,4072.34,4,New York
+2022-09-23,BMX,2765.23,5,New York
+2021-04-20,Mountain Bike,778.41,1,New York
+2022-04-23,Electric Bike,4283.22,3,New York
+2021-07-20,Hybrid Bike,1421.06,5,New York
+2022-10-23,BMX,2525.91,3,New York
+2022-06-24,Electric Bike,2747.41,5,New York
+2021-07-22,Road Bike,3421.88,5,New York
+2021-08-21,Folding Bike,3370.23,2,New York
+2022-08-20,Mountain Bike,1136.27,1,New York
+2022-07-23,Mountain Bike,4139.82,3,New York
+2022-05-22,Folding Bike,1439.42,5,New York
+2022-08-21,Electric Bike,3325.94,4,New York
+2022-12-22,BMX,3311.15,3,New York
+2022-09-20,Hybrid Bike,4573.98,5,New York
+2021-11-23,Electric Bike,2002.86,2,New York
+2021-02-22,Mountain Bike,4356.39,5,New York
+2021-06-22,Electric Bike,2563.86,2,New York
+2021-07-21,Mountain Bike,944.21,5,New York
+2022-12-23,Cruiser,4545.76,4,New York
+2022-10-23,Electric Bike,1548.55,3,New York
+2021-02-20,Cruiser,1623.8,3,New York
+2021-07-22,Folding Bike,3918.28,1,New York
+2021-07-20,Cruiser,4475.86,1,New York
+2021-09-22,Road Bike,4464.43,3,New York
+2021-05-23,Mountain Bike,2446.67,1,New York
+2021-06-24,Folding Bike,3492.68,3,New York
+2022-10-23,Mountain Bike,2688.67,3,New York
+2022-06-23,Folding Bike,962.36,1,New York
+2022-09-22,Hybrid Bike,493.73,2,New York
+2022-08-21,Cruiser,1701.52,3,New York
+2021-12-22,Mountain Bike,1204.89,5,New York
+2022-01-22,Hybrid Bike,1705.13,4,New York
+2022-12-22,Folding Bike,1508.1,3,New York
+2022-03-20,Hybrid Bike,3605.78,3,New York
+2021-08-24,Road Bike,1352.8,2,New York
+2021-08-23,Hybrid Bike,3492.97,4,New York
+2021-05-21,Folding Bike,3149.92,2,New York
+2022-12-20,Hybrid Bike,1020.48,4,New York
+2021-01-22,Hybrid Bike,1721.38,5,New York
+2021-10-21,Hybrid Bike,1200.09,3,New York
+2022-04-24,Road Bike,2727.85,2,New York
+2022-10-22,BMX,2326.58,5,New York
+2021-01-23,Hybrid Bike,3071.85,4,New York
+2021-09-22,Mountain Bike,4003.45,2,New York
+2022-06-21,BMX,2043.62,5,New York
+2021-06-22,Road Bike,3333.85,5,New York
+2022-01-24,Cruiser,4290.84,1,New York
+2022-04-20,Electric Bike,3906.55,4,New York
+2021-02-24,Road Bike,1763.14,3,New York
+2022-09-24,Electric Bike,4897.94,5,New York
+2021-02-20,Cruiser,1887.73,5,New York
+2021-08-22,BMX,2733.18,2,New York
+2021-02-21,Hybrid Bike,2603.58,3,New York
+2022-03-22,Mountain Bike,4543.23,4,New York
+2022-06-24,Mountain Bike,2753.41,1,New York
+2022-05-22,Electric Bike,2616.97,5,New York
+2022-08-23,Folding Bike,2453.82,1,New York
+2021-04-20,BMX,3015.57,2,New York
+2022-01-22,Mountain Bike,4123.54,3,New York
+2021-03-21,Cruiser,4277.92,5,New York
+2022-05-24,Electric Bike,3885.61,5,New York
+2022-05-21,BMX,1425.56,2,New York
+2022-06-23,Folding Bike,1223.1,2,New York
+2021-08-23,Mountain Bike,715.96,2,New York
+2021-12-21,Cruiser,3603.64,5,New York
+2022-12-22,Road Bike,4998.82,5,New York
+2021-09-20,Electric Bike,3816.86,1,New York
+2021-08-24,Road Bike,3938.1,3,New York
+2022-12-22,Electric Bike,1953.35,4,New York
+2022-02-21,BMX,2486.62,2,New York
+2021-04-20,Folding Bike,2520.93,5,New York
+2021-07-21,Electric Bike,4282.92,3,New York
+2021-09-21,Mountain Bike,1195.31,5,New York
+2022-04-24,Electric Bike,2577.99,2,New York
+2022-03-24,Hybrid Bike,660.06,4,New York
+2021-11-20,Folding Bike,610.58,5,New York
+2021-10-22,Folding Bike,2144.56,5,New York
+2021-07-24,Cruiser,3304.71,5,New York
+2021-04-23,Hybrid Bike,4002.62,2,New York
+2021-09-23,Cruiser,349.29,3,New York
+2021-05-21,Road Bike,4465.1,3,New York
+2022-09-21,Road Bike,2949.62,2,New York
+2022-06-22,Mountain Bike,2868.18,4,New York
+2021-02-20,Electric Bike,811.61,3,New York
+2021-03-24,Folding Bike,275.92,3,New York
+2021-11-21,Folding Bike,4639.96,3,New York
+2022-03-23,Cruiser,3435.75,2,New York
+2021-11-20,Mountain Bike,3946.62,3,New York
+2021-03-24,Road Bike,247.94,4,New York
+2022-11-21,Cruiser,2530.03,1,New York
+2022-09-20,Electric Bike,3020.57,1,New York
+2021-04-24,Cruiser,4593.64,3,New York
+2022-12-22,Cruiser,2752.61,1,New York
+2021-02-20,Folding Bike,3940.26,1,New York
+2022-03-23,Folding Bike,2795.46,5,New York
+2022-12-20,Hybrid Bike,3495.59,4,New York
+2021-06-22,BMX,1266.37,1,New York
+2021-08-24,Folding Bike,314.21,4,New York
+2022-08-20,Road Bike,3341.27,3,New York
+2021-07-22,Hybrid Bike,2538.9,1,New York
+2022-02-21,Hybrid Bike,895.53,5,New York
+2021-10-22,Cruiser,2403.55,2,New York
+2022-01-24,Cruiser,2499.34,5,New York
+2021-10-20,Cruiser,675.07,4,New York
+2022-06-22,Folding Bike,4069.92,1,New York
+2022-01-21,Folding Bike,1123.03,2,New York
+2021-05-24,Cruiser,1337.24,5,New York
+2021-10-21,Hybrid Bike,4842.94,1,New York
+2021-01-22,Hybrid Bike,3239.15,5,New York
+2021-08-23,Electric Bike,3453.77,4,New York
+2022-09-20,Hybrid Bike,1315.25,2,New York
+2021-09-20,Road Bike,1165.23,4,New York
+2022-08-20,Mountain Bike,386.73,2,New York
+2022-07-23,Mountain Bike,3329.79,3,New York
+2022-01-20,Electric Bike,1485.71,1,New York
+2022-05-23,Mountain Bike,4784.55,4,New York
+2021-08-22,Cruiser,3038.94,4,New York
+2022-07-24,Hybrid Bike,652.96,4,New York
+2021-07-21,Road Bike,2481.89,5,New York
+2022-07-20,Electric Bike,2526.59,3,New York
+2022-06-21,Cruiser,3512.2,3,New York
+2022-05-21,Folding Bike,4766.52,5,New York
+2022-09-20,BMX,432.19,5,New York
+2022-12-21,Road Bike,2540.78,4,New York
+2021-01-20,Road Bike,3733.93,4,New York
+2022-07-21,BMX,1338.45,1,New York
+2021-06-23,Folding Bike,675.0,5,New York
+2021-01-23,Mountain Bike,4572.48,5,New York
+2021-04-21,Electric Bike,2954.48,4,New York
+2021-01-23,Hybrid Bike,1766.36,3,New York
+2022-12-22,Road Bike,1148.79,1,New York
+2022-04-20,BMX,1966.82,1,New York
+2022-09-23,Cruiser,3886.28,3,New York
+2021-11-22,BMX,2871.22,2,New York
+2021-06-21,Hybrid Bike,2476.39,2,New York
+2021-02-22,Mountain Bike,4742.28,1,New York
+2021-07-24,Cruiser,3953.41,5,New York
+2022-06-22,Mountain Bike,3679.29,3,New York
+2021-02-24,Folding Bike,357.34,4,New York
+2022-04-22,Electric Bike,1086.24,1,New York
+2021-05-22,BMX,1961.17,3,New York
+2022-05-21,Hybrid Bike,2950.19,1,New York
+2021-11-23,Mountain Bike,3597.81,5,New York
+2022-08-20,Mountain Bike,840.81,2,New York
+2021-09-20,Electric Bike,3339.52,5,New York
+2022-12-22,Road Bike,592.44,4,New York
+2022-06-21,BMX,414.95,4,New York
+2021-04-24,Folding Bike,916.39,5,New York
+2022-02-20,Electric Bike,4509.32,3,New York
+2022-09-24,Folding Bike,2914.27,1,New York
+2021-08-23,BMX,2686.13,4,New York
+2022-05-24,Road Bike,1860.26,4,New York
+2022-08-23,Electric Bike,2413.34,3,New York
+2022-05-20,Folding Bike,3563.94,3,New York
+2022-02-21,BMX,662.33,3,New York
+2021-06-22,Mountain Bike,4147.89,5,New York
+2021-11-21,Mountain Bike,4262.67,2,New York
+2022-09-22,Road Bike,3107.04,1,New York
+2022-07-24,Electric Bike,2442.07,3,New York
+2021-01-22,BMX,461.36,1,New York
+2021-06-22,Folding Bike,796.12,3,New York
+2021-09-23,Road Bike,1026.14,2,New York
+2022-11-21,Electric Bike,4824.5,4,New York
+2022-01-20,Mountain Bike,2635.34,4,New York
+2022-09-20,BMX,4523.63,4,New York
+2021-12-20,Folding Bike,4742.54,1,New York
+2022-01-20,Hybrid Bike,1169.37,4,New York
+2022-07-23,Hybrid Bike,2289.92,5,New York
+2022-05-22,Cruiser,2955.94,4,New York
+2022-04-24,Electric Bike,1710.82,1,New York
+2022-06-24,Folding Bike,4913.46,4,New York
+2021-11-20,BMX,2143.47,4,New York
+2022-07-23,Hybrid Bike,2199.2,2,New York
+2021-02-23,Road Bike,413.73,4,New York
+2022-04-24,Electric Bike,2509.77,2,New York
+2021-02-24,Mountain Bike,2467.78,5,New York
+2022-03-24,Electric Bike,4794.21,4,New York
+2021-11-22,BMX,2156.59,2,New York
+2021-02-21,Road Bike,1037.62,4,New York
+2022-08-21,Mountain Bike,3788.12,4,New York
+2022-05-22,Cruiser,704.18,1,New York
+2021-05-20,Cruiser,1869.75,3,New York
+2021-01-20,Mountain Bike,1674.73,4,New York
+2021-12-22,Mountain Bike,240.94,2,New York
+2021-06-21,Electric Bike,2937.92,4,New York
+2021-03-23,Mountain Bike,283.28,1,New York
+2021-06-22,Hybrid Bike,2083.04,3,New York
+2021-11-20,Cruiser,4973.15,5,New York
+2022-09-24,BMX,3140.4,2,New York
+2021-12-23,Mountain Bike,3836.62,4,New York
+2022-06-22,Folding Bike,4614.03,2,New York
+2021-03-23,Road Bike,2222.66,4,New York
+2022-08-22,Folding Bike,4368.75,2,New York
+2021-02-21,Electric Bike,886.26,4,New York
+2021-09-23,Folding Bike,2764.87,3,New York
+2022-02-21,Electric Bike,3814.41,4,New York
+2021-03-24,Cruiser,2246.7,5,New York
+2021-04-20,Hybrid Bike,2020.08,4,New York
+2022-09-23,Folding Bike,3404.43,3,New York
+2021-08-22,Cruiser,3677.26,4,New York
+2021-07-22,Folding Bike,2850.36,4,New York
+2021-11-20,Electric Bike,877.57,4,New York
+2021-10-20,Road Bike,4390.1,5,New York
+2022-03-21,Electric Bike,4246.13,1,New York
+2022-06-20,Hybrid Bike,4079.33,1,New York
+2022-07-23,BMX,3659.53,5,New York
+2021-04-20,Cruiser,4563.07,1,New York
+2021-12-20,Mountain Bike,3794.11,1,New York
+2021-01-22,Cruiser,3377.7,1,New York
+2022-04-21,BMX,3672.86,3,New York
+2021-01-22,Hybrid Bike,3034.63,4,New York
+2022-04-22,Electric Bike,1675.59,2,New York
+2021-07-22,Cruiser,3216.26,2,New York
+2021-07-22,Folding Bike,4193.36,4,New York
+2021-07-23,BMX,3983.44,3,New York
+2022-07-22,BMX,4279.34,2,New York
+2021-08-20,Cruiser,4752.59,5,New York
+2022-01-22,BMX,3013.7,4,New York
+2022-02-23,Mountain Bike,997.93,4,New York
+2021-03-21,Road Bike,3824.0,1,New York
+2021-05-23,Mountain Bike,2767.27,3,New York
+2021-03-21,Road Bike,2462.88,3,New York
+2021-12-21,Mountain Bike,2335.75,2,New York
+2022-12-20,Folding Bike,3928.7,1,New York
+2022-01-23,Folding Bike,3701.4,2,New York
+2022-05-22,BMX,3449.65,2,New York
+2022-09-22,Cruiser,3924.22,5,New York
+2021-12-22,Electric Bike,1786.0,1,New York
+2022-12-23,Electric Bike,4047.25,4,New York
+2022-04-23,Mountain Bike,1817.04,2,New York
+2022-11-23,Cruiser,3041.85,3,New York
+2022-11-20,Cruiser,3887.1,2,New York
+2021-09-23,Folding Bike,1918.0,1,New York
+2022-07-20,Mountain Bike,2243.69,1,New York
+2021-05-21,Mountain Bike,4653.14,4,New York
+2022-09-24,Road Bike,3030.13,3,New York
+2022-07-20,Electric Bike,314.05,2,New York
+2021-03-20,Folding Bike,2458.36,3,New York
+2021-05-22,Hybrid Bike,4439.9,4,New York
+2021-07-24,BMX,1862.74,5,New York
+2021-09-24,Hybrid Bike,4113.84,1,New York
+2022-05-20,BMX,4495.06,5,New York
+2021-12-21,Road Bike,2137.99,3,New York
+2022-05-23,Road Bike,1197.56,4,New York
+2021-06-23,Mountain Bike,3590.7,4,New York
+2022-08-24,Hybrid Bike,4041.97,4,New York
+2022-06-24,Road Bike,2479.68,1,New York
+2021-10-20,Road Bike,4485.4,4,New York
+2022-11-23,Road Bike,1371.77,3,New York
+2022-12-21,Cruiser,1512.07,2,New York
+2021-04-24,Cruiser,1861.83,3,New York
+2021-01-21,Mountain Bike,1015.23,5,New York
+2022-04-20,Electric Bike,763.38,1,New York
+2021-04-24,Electric Bike,4861.88,4,New York
+2022-06-22,Hybrid Bike,1205.71,2,New York
+2021-12-22,BMX,1753.54,5,New York
+2022-07-24,Cruiser,3859.21,3,New York
+2022-10-23,Mountain Bike,2317.75,5,New York
+2021-04-24,Hybrid Bike,2743.81,4,New York
+2021-04-20,Electric Bike,1730.08,5,New York
+2022-10-23,Electric Bike,1948.37,5,New York
+2021-09-24,Road Bike,1149.9,1,New York
+2022-08-20,Mountain Bike,368.76,1,New York
+2021-05-23,Cruiser,926.66,1,New York
+2022-04-24,Hybrid Bike,1127.55,3,New York
+2022-11-22,Electric Bike,3940.26,4,New York
+2022-03-24,Cruiser,3988.2,5,New York
+2022-09-21,Road Bike,3012.06,4,New York
+2022-02-22,Folding Bike,3969.21,3,New York
+2022-08-20,Cruiser,3811.99,1,New York
+2021-08-23,Electric Bike,3151.44,1,New York
+2022-04-23,Road Bike,947.12,3,New York
+2022-09-20,Electric Bike,3233.24,1,New York
+2022-11-23,Mountain Bike,395.03,2,New York
+2022-10-23,Mountain Bike,4319.71,5,New York
+2021-07-22,Folding Bike,1047.18,3,New York
+2022-12-23,Electric Bike,1555.36,3,New York
+2022-02-24,Folding Bike,2936.33,2,New York
+2021-09-23,Folding Bike,1797.8,5,New York
+2022-09-23,Road Bike,3294.53,1,New York
+2022-04-21,Cruiser,1780.12,5,New York
+2022-01-21,BMX,2292.84,2,New York
+2022-06-24,Hybrid Bike,4797.61,3,New York
+2021-07-20,Road Bike,4290.82,2,New York
+2021-10-21,Folding Bike,4001.53,4,New York
+2021-05-20,Cruiser,4205.37,2,New York
+2022-02-21,Hybrid Bike,1692.42,5,New York
+2022-06-20,Folding Bike,3216.69,4,New York
+2022-04-23,Hybrid Bike,2620.6,3,New York
+2022-11-23,Road Bike,294.57,4,New York
+2021-03-23,Road Bike,1362.04,2,New York
+2022-05-22,Cruiser,2226.2,3,New York
+2021-12-20,Mountain Bike,2650.99,1,New York
+2022-12-20,Mountain Bike,1856.97,1,New York
+2022-10-22,BMX,2146.11,3,New York
+2022-08-24,Road Bike,201.84,5,New York
+2021-02-23,BMX,2792.24,5,New York
+2022-12-23,Electric Bike,1854.34,2,New York
+2022-02-21,Folding Bike,2904.32,2,New York
+2022-05-24,Road Bike,2575.82,4,New York
+2021-02-24,Electric Bike,4805.89,1,New York
+2022-07-20,Folding Bike,1947.06,2,New York
+2022-01-22,Road Bike,1601.43,5,New York
+2022-08-20,Mountain Bike,4651.68,4,New York
+2022-11-21,Electric Bike,1165.55,1,New York
+2022-01-21,Hybrid Bike,4158.65,2,New York
+2022-12-23,Folding Bike,3818.11,5,New York
+2022-12-21,Road Bike,855.98,3,New York
+2022-11-21,Hybrid Bike,2526.19,3,New York
+2022-03-20,Electric Bike,1943.47,3,New York
+2021-07-21,Electric Bike,4552.95,5,New York
+2021-02-23,Road Bike,4701.56,4,New York
+2021-04-24,BMX,4627.75,4,New York
+2022-10-22,Folding Bike,2075.07,4,New York
+2022-09-23,Road Bike,2074.93,4,New York
+2021-12-23,Cruiser,270.84,2,New York
+2021-01-23,Hybrid Bike,3982.31,5,New York
+2021-09-21,Mountain Bike,2259.41,5,New York
+2021-09-22,Cruiser,3256.63,1,New York
+2021-07-20,BMX,2129.78,5,New York
+2022-04-23,Electric Bike,4569.57,1,New York
+2021-06-20,Electric Bike,4262.41,5,New York
+2022-08-24,Mountain Bike,2610.79,5,New York
+2021-06-20,BMX,4998.18,2,New York
+2021-10-21,Folding Bike,3584.96,4,New York
+2021-06-20,Mountain Bike,802.74,5,New York
+2022-10-21,Mountain Bike,441.28,1,New York
+2022-03-21,Road Bike,2800.38,1,New York
+2022-01-20,Hybrid Bike,4571.03,4,New York
+2022-04-22,BMX,1244.53,5,New York
+2021-11-22,Mountain Bike,1525.87,4,New York
+2021-05-21,Electric Bike,823.38,1,New York
+2022-11-20,Electric Bike,3775.0,3,New York
+2021-06-21,Road Bike,2240.48,5,New York
+2021-08-22,Electric Bike,3442.93,3,New York
+2021-03-22,Cruiser,1846.86,4,New York
+2021-05-21,Hybrid Bike,2350.56,2,New York
+2022-07-21,Mountain Bike,2425.19,2,New York
+2022-10-21,Folding Bike,1169.39,1,New York
+2022-01-24,Road Bike,4548.31,4,New York
+2022-09-22,Road Bike,4244.42,5,New York
+2021-11-22,Road Bike,494.79,1,New York
+2021-12-21,Road Bike,1802.67,5,New York
+2021-08-23,Cruiser,2842.78,3,New York
+2021-05-23,Road Bike,4860.69,3,New York
+2022-03-20,Hybrid Bike,2131.33,4,New York
+2021-04-22,Folding Bike,912.88,1,New York
+2021-12-22,Folding Bike,1534.14,1,New York
+2022-07-22,Folding Bike,1048.37,1,New York
+2022-05-22,Cruiser,1306.4,5,New York
+2022-02-21,Road Bike,4946.64,2,New York
+2021-03-22,Road Bike,1983.2,3,New York
+2021-07-22,Electric Bike,828.43,2,New York
+2021-11-22,BMX,1701.13,3,New York
+2022-05-23,Mountain Bike,1831.11,4,New York
+2022-04-22,Cruiser,359.84,2,New York
+2022-03-22,Road Bike,2640.15,1,New York
+2022-09-20,Mountain Bike,3029.75,2,New York
+2021-05-20,BMX,4367.91,5,New York
+2022-05-20,Cruiser,1562.5,1,New York
+2022-03-21,Folding Bike,303.66,5,New York
+2022-01-24,Road Bike,2129.37,4,New York
+2022-04-22,Folding Bike,3443.29,2,New York
+2021-04-21,BMX,4019.19,5,New York
+2022-07-20,Electric Bike,1818.8,3,New York
+2022-09-23,Mountain Bike,4703.49,5,New York
+2022-11-22,Cruiser,3057.53,5,New York
+2021-11-20,Road Bike,720.4,3,New York
+2021-02-21,BMX,1203.73,3,New York
+2022-11-21,Road Bike,4623.63,4,New York
+2022-12-22,Hybrid Bike,4805.64,2,New York
+2022-06-22,Folding Bike,1576.37,1,New York
+2021-02-24,Electric Bike,1039.74,5,New York
+2022-05-21,Folding Bike,1262.41,1,New York
+2022-06-22,Electric Bike,1509.44,3,New York
+2021-07-22,Mountain Bike,2119.72,3,New York
+2021-07-24,Mountain Bike,2241.94,5,New York
+2022-03-21,Mountain Bike,1269.24,3,New York
+2022-10-20,Electric Bike,1078.8,2,New York
+2021-07-22,Mountain Bike,3303.09,5,New York
+2022-04-21,Electric Bike,2058.73,3,New York
+2021-09-22,Road Bike,4890.55,1,New York
+2022-02-24,BMX,3087.05,4,New York
+2021-05-23,Folding Bike,4836.55,2,New York
+2021-10-23,Hybrid Bike,729.88,5,New York
+2022-04-20,Cruiser,2094.75,3,New York
+2021-01-22,Mountain Bike,4016.35,4,New York
+2022-07-22,Electric Bike,1354.11,4,New York
+2022-11-20,Mountain Bike,3634.66,5,New York
+2021-01-22,BMX,464.81,3,New York
+2021-04-22,Electric Bike,769.04,4,New York
+2022-03-24,Mountain Bike,2983.09,1,New York
+2022-08-22,Cruiser,2093.87,1,New York
+2022-01-24,Mountain Bike,4045.97,2,New York
+2022-11-20,Road Bike,2385.58,5,New York
+2021-10-23,Electric Bike,4173.59,4,New York
+2022-05-22,Mountain Bike,948.82,2,New York
+2021-10-22,Road Bike,4228.14,2,New York
+2022-10-23,BMX,576.62,4,New York
+2022-05-22,Cruiser,3646.83,2,New York
+2021-09-24,Road Bike,1842.77,3,New York
+2021-09-20,Cruiser,1035.83,4,New York
+2021-06-24,Electric Bike,3681.57,3,New York
+2022-05-23,Hybrid Bike,727.35,4,New York
+2022-10-21,BMX,3297.09,2,New York
+2021-02-23,Folding Bike,1732.69,1,New York
+2021-03-21,Mountain Bike,4623.06,4,New York
+2021-06-22,Road Bike,4297.38,2,New York
+2022-03-22,Electric Bike,2314.96,5,New York
+2021-05-24,BMX,2160.57,3,New York
+2021-09-20,Road Bike,4531.19,1,New York
+2022-04-20,Mountain Bike,3862.08,3,New York
+2022-09-20,Road Bike,4134.42,3,New York
+2022-07-24,Folding Bike,605.02,4,New York
+2021-05-24,Folding Bike,2217.34,2,New York
+2021-03-20,Road Bike,2320.52,5,New York
+2021-07-24,Mountain Bike,3818.24,3,New York
+2021-04-24,Cruiser,2086.64,3,New York
+2021-01-24,Mountain Bike,4616.04,4,New York
+2022-07-21,Folding Bike,4800.22,4,New York
+2022-08-20,BMX,1198.23,5,New York
+2022-11-21,Road Bike,2671.41,5,New York
+2021-05-24,Cruiser,3692.53,4,New York
+2022-01-24,Hybrid Bike,2985.29,3,New York
+2021-06-24,Electric Bike,2823.37,3,New York
+2021-08-20,Hybrid Bike,1990.9,4,New York
+2021-06-20,Cruiser,2363.94,2,New York
+2022-05-20,Road Bike,2282.9,5,New York
+2022-05-24,BMX,3067.2,1,New York
+2021-01-23,BMX,3510.19,5,New York
+2022-10-23,Cruiser,2983.86,4,New York
+2022-02-23,Road Bike,1148.23,4,New York
+2022-02-21,BMX,3297.01,5,New York
+2021-08-24,Folding Bike,1830.43,4,New York
+2022-12-22,Folding Bike,251.75,1,New York
+2021-03-23,BMX,3457.54,2,New York
+2021-02-24,Hybrid Bike,4212.22,1,New York
+2022-11-22,Electric Bike,831.99,3,New York
+2021-03-20,Cruiser,3651.43,4,New York
+2022-03-23,Mountain Bike,2003.58,2,New York
+2021-11-20,Mountain Bike,1996.8,1,New York
+2021-09-22,Electric Bike,1192.02,2,New York
+2022-07-23,Cruiser,756.44,1,New York
+2021-01-20,Cruiser,1756.09,2,New York
+2022-03-20,Hybrid Bike,3680.71,1,New York
+2021-05-20,Folding Bike,288.38,3,New York
+2022-06-24,Mountain Bike,3733.11,1,New York
+2021-09-23,Hybrid Bike,3417.8,2,New York
+2022-01-23,Mountain Bike,3999.67,1,New York
+2021-02-21,BMX,4649.73,3,New York
+2021-05-20,Hybrid Bike,1555.82,2,New York
+2022-11-20,Folding Bike,1077.97,3,New York
+2021-06-21,Electric Bike,1690.88,1,New York
+2021-04-22,BMX,1478.13,2,New York
+2022-04-22,Road Bike,2183.9,2,New York
+2022-03-21,BMX,4860.6,5,New York
+2022-08-23,Road Bike,4463.5,5,New York
+2021-06-21,Road Bike,2972.7,1,New York
+2021-01-22,Folding Bike,478.05,5,New York
+2021-05-24,Cruiser,4826.34,5,New York
+2021-05-20,Hybrid Bike,1745.91,4,New York
+2022-02-23,Cruiser,2246.77,2,New York
+2021-11-23,Mountain Bike,3175.32,1,New York
+2022-05-20,Hybrid Bike,2182.8,2,New York
+2022-05-21,BMX,1812.01,4,New York
+2022-06-23,Cruiser,1903.73,2,New York
+2022-02-24,Hybrid Bike,3634.06,4,New York
+2021-05-22,Road Bike,912.62,3,New York
+2021-06-23,Road Bike,3281.11,2,New York
+2022-03-24,BMX,4508.85,5,New York
+2021-05-20,Cruiser,4311.4,2,New York
+2022-09-21,Road Bike,3863.83,4,New York
+2021-09-20,Cruiser,2199.62,4,New York
+2022-12-21,Folding Bike,3037.57,3,New York
+2021-03-24,Electric Bike,3296.98,1,New York
+2022-06-23,Road Bike,3904.07,2,New York
+2022-04-21,Mountain Bike,1887.03,5,New York
+2021-03-22,Mountain Bike,3346.18,4,New York
+2021-10-23,BMX,1826.0,2,New York
+2021-05-24,Electric Bike,3774.66,5,New York
+2022-06-21,Electric Bike,1832.02,2,New York
+2022-06-24,Hybrid Bike,1465.93,3,New York
+2022-06-24,Road Bike,2968.59,1,New York
+2022-07-22,Electric Bike,898.93,4,New York
+2021-09-20,Hybrid Bike,4212.79,2,New York
+2021-08-22,Mountain Bike,1534.89,5,New York
+2021-02-23,BMX,3605.05,5,New York
+2022-08-23,Mountain Bike,382.29,1,New York
+2022-03-23,Road Bike,524.28,5,New York
+2022-10-23,BMX,3097.35,5,New York
+2022-08-23,BMX,330.56,3,New York
+2022-05-21,Road Bike,3223.81,1,New York
+2021-04-22,Electric Bike,3929.62,5,New York
+2021-05-21,Mountain Bike,1614.31,4,New York
+2021-01-23,Folding Bike,1876.18,1,New York
+2021-02-24,Electric Bike,778.68,1,New York
+2022-03-20,Mountain Bike,3097.58,2,New York
+2021-07-24,Electric Bike,1406.49,1,New York
+2021-01-23,Hybrid Bike,4260.92,3,New York
+2022-12-22,Road Bike,1863.2,5,New York
+2022-04-23,Road Bike,3417.02,1,New York
+2022-06-22,Folding Bike,266.78,2,New York
+2022-11-21,Mountain Bike,3573.42,2,New York
+2022-03-22,Cruiser,2762.91,4,New York
+2021-03-20,BMX,1784.49,2,New York
+2022-07-23,Folding Bike,3236.2,4,New York
+2022-05-23,BMX,972.58,3,New York
+2021-01-20,BMX,1651.29,4,New York
+2021-08-20,BMX,3275.04,5,New York
+2022-12-21,Road Bike,951.13,5,New York
+2021-06-21,Electric Bike,3142.41,3,New York
+2022-09-24,Road Bike,552.09,3,New York
+2022-07-21,Road Bike,2896.9,4,New York
+2021-06-24,Mountain Bike,4912.42,2,New York
+2022-07-22,BMX,2976.74,1,New York
+2022-03-24,Road Bike,4561.28,3,New York
+2022-11-21,Cruiser,4546.3,2,New York
+2022-08-22,BMX,4703.82,5,New York
+2022-12-20,Folding Bike,267.16,4,New York
+2022-08-22,Hybrid Bike,3858.97,3,New York
+2021-06-23,BMX,758.01,3,New York
+2021-01-20,Hybrid Bike,1643.47,4,New York
+2022-07-23,Hybrid Bike,995.69,3,New York
+2021-03-21,Road Bike,448.25,3,New York
+2022-07-24,Road Bike,2483.42,2,New York
+2021-01-20,Hybrid Bike,4661.01,1,New York
+2022-04-20,BMX,3416.03,3,New York
+2022-05-22,Road Bike,3165.78,1,New York
+2021-01-20,Hybrid Bike,2423.74,4,New York
+2022-05-22,Road Bike,2558.39,2,New York
+2021-01-24,Hybrid Bike,2713.15,3,New York
+2022-06-20,Folding Bike,3938.81,4,New York
+2022-07-21,Folding Bike,4938.25,2,New York
+2021-02-22,Electric Bike,3448.29,5,New York
+2022-06-21,Cruiser,2176.56,5,New York
+2021-12-20,Cruiser,447.62,5,New York
+2021-12-20,Folding Bike,1730.6,4,New York
+2021-01-23,Mountain Bike,361.6,2,New York
+2022-01-22,Electric Bike,4405.63,4,New York
+2021-12-23,Cruiser,208.66,3,New York
+2021-08-21,BMX,2696.63,3,New York
+2021-01-20,BMX,4200.77,3,New York
+2022-10-22,Road Bike,472.61,1,New York
+2021-04-22,Folding Bike,3849.39,5,New York
+2021-05-24,Hybrid Bike,4089.62,1,New York
+2021-04-23,Folding Bike,2445.01,2,New York
+2022-09-23,BMX,4908.45,4,New York
+2022-09-20,Electric Bike,3805.18,3,New York
+2022-01-24,Mountain Bike,1510.63,1,New York
+2022-06-24,Hybrid Bike,1040.87,2,New York
+2022-12-23,Folding Bike,981.48,5,New York
+2022-05-23,BMX,3544.35,2,New York
+2022-12-20,Cruiser,4106.14,4,New York
+2021-01-23,Mountain Bike,4531.47,3,New York
+2021-11-22,Cruiser,2151.78,1,New York
+2022-07-22,Folding Bike,3045.9,5,New York
+2022-12-20,Electric Bike,3896.79,3,New York
+2021-04-21,BMX,1274.11,1,New York
+2021-10-21,Hybrid Bike,2665.82,1,New York
+2021-04-24,Electric Bike,1466.29,3,New York
+2021-08-24,Road Bike,358.4,4,New York
+2021-03-24,Road Bike,388.19,5,New York
+2021-08-20,Cruiser,1470.67,4,New York
+2022-03-20,Cruiser,1944.66,3,New York
+2021-11-22,Hybrid Bike,3584.98,3,New York
+2021-11-20,Hybrid Bike,227.16,1,New York
+2022-07-20,Cruiser,1088.56,5,New York
+2021-12-22,Hybrid Bike,4597.68,4,New York
+2022-10-22,Hybrid Bike,4341.47,3,New York
+2022-01-23,BMX,3706.31,5,New York
+2021-06-20,Electric Bike,2238.49,4,New York
+2022-11-22,Hybrid Bike,710.18,3,New York
+2022-12-20,Hybrid Bike,3028.26,5,New York
+2021-11-23,Mountain Bike,1021.25,3,New York
+2021-07-20,Cruiser,4574.13,1,New York
+2022-08-20,Mountain Bike,3584.43,4,New York
+2022-07-21,Hybrid Bike,4210.13,3,New York
+2021-04-23,Folding Bike,3546.08,1,New York
+2022-12-20,Hybrid Bike,2959.3,1,New York
+2022-01-20,Road Bike,3762.34,5,New York
+2021-09-22,Folding Bike,4221.38,1,New York
+2021-07-24,Cruiser,4678.64,5,New York
+2021-05-22,Cruiser,1905.06,5,New York
+2021-09-24,Road Bike,3596.9,5,New York
+2021-01-22,Cruiser,2494.95,2,New York
+2021-01-20,Cruiser,3170.16,2,New York
+2021-08-21,BMX,954.98,2,New York
+2021-08-24,Mountain Bike,1014.18,3,New York
+2022-08-20,Road Bike,842.76,4,New York
+2021-05-20,Hybrid Bike,1303.93,2,New York
+2022-03-23,Mountain Bike,3362.93,3,New York
+2021-06-20,BMX,2759.01,5,New York
+2021-12-20,Mountain Bike,2370.59,4,New York
+2021-05-22,Hybrid Bike,2650.16,1,New York
+2021-01-22,Road Bike,3714.12,2,New York
+2021-11-21,Electric Bike,1443.6,3,New York
+2022-03-20,Folding Bike,3275.08,5,New York
+2021-02-22,Mountain Bike,4855.27,1,New York
+2022-07-21,Cruiser,2540.42,1,New York
+2021-04-23,Road Bike,4710.7,4,New York
+2022-02-20,BMX,2432.63,2,New York
+2021-07-24,Electric Bike,207.65,3,New York
+2021-07-24,Folding Bike,3030.54,2,New York
+2021-09-20,BMX,2789.6,5,New York
+2021-11-21,Folding Bike,1387.89,5,New York
+2022-02-21,BMX,721.65,2,New York
+2022-07-20,Hybrid Bike,3214.41,3,New York
+2021-03-23,Road Bike,506.4,3,New York
+2022-09-22,Mountain Bike,1966.99,3,New York
+2022-05-23,Electric Bike,1029.78,5,New York
+2022-06-20,Cruiser,2481.39,4,New York
+2022-11-23,Road Bike,3649.47,3,New York
+2022-04-22,Mountain Bike,971.83,2,New York
+2022-05-24,Mountain Bike,4613.78,4,New York
+2021-10-22,Hybrid Bike,3564.44,3,New York
+2021-06-20,BMX,2513.17,2,New York
+2021-08-20,Cruiser,458.93,5,New York
+2022-09-20,Mountain Bike,1480.16,1,New York
+2022-09-22,Mountain Bike,4423.53,3,New York
+2022-06-22,Electric Bike,422.94,2,New York
+2021-03-23,Cruiser,3456.94,1,New York
+2022-06-20,Road Bike,2607.37,5,New York
+2022-05-22,Mountain Bike,3391.89,1,New York
+2022-05-24,Folding Bike,283.57,5,New York
+2022-03-20,Electric Bike,2269.7,2,New York
+2022-06-23,BMX,2312.32,4,New York
+2021-05-20,BMX,4400.69,1,New York
+2022-02-20,Electric Bike,1418.25,2,New York
+2021-04-22,Hybrid Bike,2407.04,1,New York
+2022-06-21,Road Bike,3149.85,2,New York
+2022-09-20,Road Bike,1948.55,4,New York
+2021-12-21,Cruiser,4972.78,2,New York
+2022-09-21,Folding Bike,1147.47,4,New York
+2021-02-20,Folding Bike,903.81,1,New York
+2021-09-20,BMX,1025.19,1,New York
+2022-10-21,Electric Bike,956.15,5,New York
+2022-03-21,Mountain Bike,4268.28,1,New York
+2022-01-23,Folding Bike,3831.48,3,New York
+2022-02-24,Electric Bike,2289.02,3,New York
+2021-12-21,Mountain Bike,758.58,2,New York
+2022-05-22,Hybrid Bike,3821.06,4,New York
+2022-07-21,BMX,3028.14,4,New York
+2021-06-24,Electric Bike,2913.08,4,New York
+2021-07-22,BMX,4492.66,2,New York
+2022-12-22,Electric Bike,4579.49,4,New York
+2021-01-24,Mountain Bike,3752.35,5,New York
+2022-04-22,Electric Bike,2836.79,1,New York
+2022-05-20,Folding Bike,4907.87,2,New York
+2022-04-21,Electric Bike,2345.21,3,New York
+2022-09-22,Hybrid Bike,2854.8,2,New York
+2021-03-22,Electric Bike,4050.69,3,New York
+2022-07-23,Mountain Bike,2718.83,3,New York
+2022-11-20,Electric Bike,277.7,5,New York
+2021-11-22,Road Bike,2797.72,5,New York
+2021-01-24,Electric Bike,4496.0,5,New York
+2021-06-22,Hybrid Bike,2304.91,2,New York
+2021-10-23,Electric Bike,394.84,2,New York
+2021-12-21,Road Bike,4789.24,3,New York
+2022-09-21,Cruiser,1677.49,3,New York
+2022-07-22,Cruiser,1464.5,5,New York
+2022-04-24,Folding Bike,3625.37,5,New York
+2022-01-24,Electric Bike,3533.49,5,New York
+2021-06-23,Mountain Bike,4916.86,1,New York
+2021-08-23,Road Bike,730.65,3,New York
+2021-11-23,Hybrid Bike,2831.89,4,New York
+2021-01-22,Mountain Bike,1558.4,5,New York
+2022-12-21,Cruiser,3507.06,2,New York
+2021-04-20,Cruiser,2032.51,4,New York
+2021-12-21,BMX,818.55,1,New York
+2022-11-20,Cruiser,331.76,3,New York
+2021-03-21,Mountain Bike,1982.43,5,New York
+2022-07-24,Mountain Bike,593.03,4,New York
+2022-03-23,Cruiser,3368.19,2,New York
+2022-05-21,Hybrid Bike,3075.87,1,New York
+2021-07-22,Electric Bike,4837.03,3,New York
+2022-12-22,BMX,842.89,4,New York
+2021-09-22,Mountain Bike,1216.49,2,New York
+2022-04-22,Cruiser,3824.2,2,New York
+2022-12-22,Cruiser,4833.89,5,New York
+2021-07-23,Electric Bike,4748.44,4,New York
+2021-12-21,Electric Bike,1191.83,5,New York
+2021-03-24,Folding Bike,2022.95,4,New York
+2021-01-22,Folding Bike,368.6,2,New York
+2022-08-22,Electric Bike,4030.02,3,New York
+2021-09-22,Folding Bike,1360.47,3,New York
+2021-01-24,Mountain Bike,1483.62,2,New York
+2021-09-24,Cruiser,3318.14,3,New York
+2021-05-22,Cruiser,3786.15,2,New York
+2022-09-23,Road Bike,1490.51,3,New York
+2022-03-20,Electric Bike,2508.09,3,New York
+2021-03-22,Road Bike,4418.46,4,New York
+2021-12-20,Road Bike,2770.42,5,New York
+2021-12-21,Hybrid Bike,290.02,3,New York
+2022-11-22,Hybrid Bike,424.83,3,New York
+2022-06-23,Cruiser,3079.1,1,New York
+2021-06-21,Mountain Bike,3225.59,3,New York
+2021-07-21,Mountain Bike,547.84,2,New York
+2021-05-20,Cruiser,3306.02,3,New York
+2022-04-21,Mountain Bike,4572.88,5,New York
+2022-11-21,Folding Bike,622.35,1,New York
+2021-10-20,Mountain Bike,223.65,4,New York
+2022-08-20,Folding Bike,1283.5,3,New York
+2022-03-24,Road Bike,2554.02,1,New York
+2021-06-22,Hybrid Bike,1257.59,1,New York
+2022-07-23,Cruiser,3710.21,2,New York
+2021-06-24,Mountain Bike,1230.31,3,New York
+2021-05-22,Cruiser,719.02,2,New York
+2021-05-20,Electric Bike,1605.24,3,New York
+2022-07-24,Cruiser,3154.3,3,New York
+2022-11-23,Folding Bike,2190.54,1,New York
+2021-06-20,BMX,1417.85,4,New York
+2022-12-21,Hybrid Bike,972.16,4,New York
+2021-06-20,Cruiser,4566.62,5,New York
+2021-05-21,Electric Bike,2286.6,3,New York
+2021-08-24,Road Bike,3791.13,3,New York
+2021-08-24,Electric Bike,4805.19,4,New York
+2022-02-21,Mountain Bike,1523.81,3,New York
+2021-05-23,Cruiser,303.39,1,New York
+2022-03-20,BMX,3954.85,5,New York
+2022-09-20,Electric Bike,3424.7,1,New York
+2021-09-22,Electric Bike,790.29,1,New York
+2021-02-22,Hybrid Bike,659.34,2,New York
+2022-11-20,Road Bike,3301.05,3,New York
+2021-04-22,BMX,271.37,2,New York
+2022-02-22,Road Bike,950.76,1,New York
+2022-04-21,Cruiser,436.31,2,New York
+2022-09-21,Cruiser,2044.84,5,New York
+2021-08-20,Cruiser,1472.64,1,New York
+2022-07-24,Folding Bike,2851.04,2,New York
+2021-01-23,Hybrid Bike,1136.23,2,New York
+2021-10-20,Mountain Bike,2046.22,5,New York
+2022-03-20,BMX,1515.72,2,New York
+2022-01-23,Mountain Bike,3782.78,5,New York
+2021-10-20,Hybrid Bike,4204.78,1,New York
+2021-12-23,Mountain Bike,1507.58,5,New York
+2021-01-21,Folding Bike,382.28,2,New York
+2022-08-20,Electric Bike,2807.29,5,New York
+2022-04-20,Folding Bike,3344.78,3,New York
+2021-08-20,Folding Bike,2170.25,5,New York
+2022-07-23,Mountain Bike,688.92,2,New York
+2021-04-21,Cruiser,4320.63,4,New York
+2022-08-23,Cruiser,1123.47,5,New York
+2021-02-23,Cruiser,3155.88,4,New York
+2022-11-23,BMX,2526.35,2,New York
+2021-11-23,Road Bike,3892.18,3,New York
+2022-03-22,Road Bike,328.56,4,New York
+2022-12-22,Mountain Bike,1810.19,1,New York
+2022-12-20,Folding Bike,2554.53,3,New York
+2021-11-22,Folding Bike,3038.79,2,New York
+2021-12-20,Road Bike,738.11,2,New York
+2021-08-22,Cruiser,623.28,5,New York
+2022-05-22,BMX,3581.56,4,New York
+2021-10-22,Hybrid Bike,4017.89,5,New York
+2022-06-22,Electric Bike,235.74,4,New York
+2021-12-22,Electric Bike,2037.32,5,New York
+2021-08-23,Electric Bike,2996.14,5,New York
+2021-11-20,Cruiser,2503.28,5,New York
+2021-07-24,Road Bike,2694.63,3,New York
+2022-01-22,BMX,771.95,3,New York
+2021-06-21,Road Bike,3805.98,3,New York
+2022-07-20,BMX,4077.35,1,New York
+2021-04-21,Cruiser,4264.72,2,New York
+2022-10-21,Mountain Bike,4078.13,5,New York
+2022-11-21,Hybrid Bike,3538.47,2,New York
+2022-06-22,Folding Bike,2427.83,2,New York
+2022-02-21,Road Bike,276.14,1,New York
+2021-11-21,Mountain Bike,2101.05,2,New York
+2021-06-20,Hybrid Bike,3705.27,1,New York
+2021-12-23,Cruiser,2576.87,1,New York
+2021-03-20,Road Bike,1029.68,2,New York
+2021-12-20,Folding Bike,4889.55,5,New York
+2021-11-21,Hybrid Bike,767.54,5,New York
+2022-05-22,Hybrid Bike,692.77,4,New York
+2022-11-21,Electric Bike,1234.84,1,New York
+2021-04-21,BMX,2973.96,3,New York
+2021-12-22,Hybrid Bike,2007.89,5,New York
+2021-05-22,Cruiser,3854.57,5,New York
+2022-04-22,BMX,3735.17,1,New York
+2022-07-20,Hybrid Bike,1701.21,1,New York
+2022-03-23,Electric Bike,3710.78,1,New York
+2022-08-20,Road Bike,2421.27,1,New York
+2022-09-23,BMX,2054.37,3,New York
+2022-01-20,Hybrid Bike,4442.34,4,New York
+2021-07-23,Road Bike,416.39,4,New York
+2022-01-20,BMX,4469.48,1,New York
+2021-08-23,Electric Bike,4198.56,3,New York
+2022-11-20,Electric Bike,2441.65,4,New York
+2022-08-23,Electric Bike,3933.27,2,New York
+2022-08-20,Electric Bike,4705.62,2,New York
+2021-03-23,Hybrid Bike,952.94,5,New York
+2021-02-20,Cruiser,720.61,1,New York
+2021-10-22,Hybrid Bike,3478.52,1,New York
+2022-10-22,Cruiser,1730.16,3,New York
+2021-09-22,Folding Bike,322.78,5,New York
+2021-04-20,Road Bike,2639.77,5,New York
+2021-09-22,BMX,599.05,4,New York
+2021-03-21,Mountain Bike,2544.93,2,New York
+2021-08-23,Cruiser,1343.12,2,New York
+2022-03-24,Cruiser,2195.24,1,New York
+2022-08-21,BMX,228.2,4,New York
+2021-04-20,Hybrid Bike,4270.55,3,New York
+2021-02-22,Folding Bike,3706.04,1,New York
+2021-01-22,Electric Bike,4634.68,2,New York
+2021-02-23,Road Bike,2809.75,4,New York
+2021-06-22,Folding Bike,3023.56,3,New York
+2022-06-22,Electric Bike,4381.83,4,New York
+2022-03-24,BMX,3023.12,3,New York
+2022-01-20,Electric Bike,2567.96,5,New York
+2022-04-22,BMX,1039.94,1,New York
+2021-06-22,Cruiser,4252.89,4,New York
+2022-03-24,Road Bike,4685.88,3,New York
+2021-07-21,Mountain Bike,737.73,4,New York
+2022-06-22,Electric Bike,3827.68,5,New York
+2022-09-23,Cruiser,4029.42,1,New York
+2022-11-21,Cruiser,359.31,3,New York
+2022-03-22,Cruiser,603.23,1,New York
+2021-10-23,Hybrid Bike,2294.08,5,New York
+2022-06-21,Folding Bike,4419.19,3,New York
+2021-03-20,Hybrid Bike,3999.11,1,New York
+2022-05-22,Electric Bike,1302.39,1,New York
+2022-01-24,Electric Bike,4932.53,1,New York
+2021-01-24,Cruiser,2085.5,4,New York
+2021-08-22,Cruiser,1425.22,4,New York
+2021-02-22,BMX,711.03,5,New York
